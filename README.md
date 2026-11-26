@@ -35,7 +35,7 @@ I am a passionate Computing graduate from National College of Information Techno
 ## 📫 Connect With Me
 - **Email:** blessingskishindosabuni@gmail.com
 - **LinkedIn:** https://www.linkedin.com/in/blessings-sabuni-kishindo-3156b529a/
-- **Portfolio:** https://mac-os-portfolio-pink-seven.vercel.app/
+- **Portfolio:** https://3-d-portfolio-omega-topaz.vercel.app/
 
 ---
 
