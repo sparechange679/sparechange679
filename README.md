@@ -1,34 +1,42 @@
 ## 👋 Hi there, I'm Blessings Kishindo Sabuni
 
-🎓 **BSc (Hons) Computing Graduate** | **Full-Stack Developer** | **Database Specialist**
+🎓 **BSc (Hons) Computing Graduate** | **Full-Stack Developer** | **Database-Focused**
 
-I am a passionate Computing graduate from National College of Information Technology (NACIT), which is under the University of Greenwich (UoG) with strong expertise in **full-stack web development** and **database design**, Skilled in **MySQL, Oracle, MongoDB, MERN Stack, React.js, and Laravel**, I thrive on building responsive, accessible, and secure applications that solve real-world problems.
+I am a Computing graduate from the National College of Information Technology (NACIT), in partnership with the University of Greenwich (UoG), with strong foundations in **full-stack web development** and **database design**. I work with **React, Next.js, Laravel, MySQL, and Oracle**, and I like building responsive, accessible, and secure applications that solve real-world problems.
+
+🔎 Open to IT and software development opportunities.
 
 ---
 
 ## 🚀 Skills & Technologies
 - **Databases:** MySQL, Oracle, MongoDB, SQLite, Prisma
-- **Languages & Frameworks:** JavaScript, TypeScript, PHP, React.js, Node.js, Express.js, Laravel
-- **Frontend:** HTML, CSS, Tailwind CSS, Material UI, Shad CN
-- **Tools & Practices:** Git/GitHub, REST API's, WCAG Accessibility, Responsive Design
+- **Languages & Frameworks:** JavaScript, TypeScript, PHP, React.js, Next.js, Node.js, Express.js, Laravel
+- **Frontend:** HTML, CSS, Tailwind CSS, Material UI, shadcn/ui
+- **Tools & Practices:** Git/GitHub, Vercel, REST APIs, WCAG Accessibility, Responsive Design
 
 ---
 
 ## 📂 Featured Projects
-- **Toll Collection System** - Full-stack solution for Malawi Roads Fund Administration, integrating frontend, backend, and database.
-- **Pharmacy Management System** - Mobile-responsive CRUD app with secure payment, authentication, and WCAG compliance.
-- **Enterprise Database Solutions** - Scalable databases with CRUD operations and robust authorization.
-- **Automotive Company Website** - Pixel-perfect, responsive site with cross-browser compatibility.
+- **JobPilot** - AI-powered job hunting assistant for developers, built with Next.js. It helps users build a profile, upload a resume, find relevant jobs, score them against their skills, and research companies before applying.
+- **Toll Collection System** - Final year project for the Malawi Roads Fund Administration. Laravel 12 backend with a React frontend and MySQL, featuring wallet top-ups through Stripe, automatic toll deduction, vehicle-based pricing, email receipts, monthly reports, and gate hardware integration.
+- **Pharmacy Management System** - Mobile-responsive CRUD application with secure authentication and WCAG accessibility compliance.
+- **Enterprise Database Solutions** - Scalable MySQL and Oracle databases with CRUD operations and role-based authorisation.
+- **Automotive Company Website** - Responsive site with cross-browser compatibility.
 
-👉 Explore my repositories for detailed documentation and code samples
+👉 Explore my repositories for documentation and code samples.
+
+---
+
+## 🎖️ Certifications
+- **Next.js App Router Fundamentals** - Vercel
 
 ---
 
 ## 🌟 Strengths
-- Detail-oriented & analytical
+- Detail-oriented and analytical
 - Skilled in secure database design
-- Adaptive & quick learner
-- Problem solver with user focus
+- Adaptive and a quick learner
+- Problem solver with a user focus
 
 ---
 
