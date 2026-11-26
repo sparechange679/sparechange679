@@ -17,7 +17,7 @@ I am a Computing graduate from the National College of Information Technology (N
 ---
 
 ## 📂 Featured Projects
-- **JobPilot** - AI-powered job hunting assistant for developers, built with Next.js. It helps users build a profile, upload a resume, find relevant jobs, score them against their skills, and research companies before applying.
+- [**JobPilot**](https://job-pilot-gamma-sooty.vercel.app/) - AI-powered job hunting assistant for developers, built with Next.js. It helps users build a profile, upload a resume, find relevant jobs, score them against their skills, and research companies before applying.
 - **Toll Collection System** - Final year project for the Malawi Roads Fund Administration. Laravel 12 backend with a React frontend and MySQL, featuring wallet top-ups through Stripe, automatic toll deduction, vehicle-based pricing, email receipts, monthly reports, and gate hardware integration.
 - **Pharmacy Management System** - Mobile-responsive CRUD application with secure authentication and WCAG accessibility compliance.
 - **Enterprise Database Solutions** - Scalable MySQL and Oracle databases with CRUD operations and role-based authorisation.
@@ -28,6 +28,9 @@ I am a Computing graduate from the National College of Information Technology (N
 ---
 
 ## 🎖️ Certifications
+- **BSc Hons in Computing (with Information Systems)** - UoG
+- **Level 5 Diploma in Computing (with Business Management)** - NCC
+- **Level 4 Diploma in Computing (with Business Management)** - NCC
 - **Next.js App Router Fundamentals** - Vercel
 
 ---
@@ -42,8 +45,8 @@ I am a Computing graduate from the National College of Information Technology (N
 
 ## 📫 Connect With Me
 - **Email:** blessingskishindosabuni@gmail.com
-- **LinkedIn:** https://www.linkedin.com/in/blessings-sabuni-kishindo-3156b529a/
-- **Portfolio:** https://3-d-portfolio-omega-topaz.vercel.app/
+- [**LinkedIn:**](https://www.linkedin.com/in/blessings-sabuni-kishindo-3156b529a/)
+- [**Portfolio:**](https://3-d-portfolio-omega-topaz.vercel.app/)
 
 ---
 
